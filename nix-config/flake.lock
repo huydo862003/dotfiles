@@ -17,6 +17,7 @@
       "original": {
         "owner": "ryantm",
         "repo": "agenix",
+        "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
         "type": "github"
       }
     },
@@ -37,6 +38,7 @@
       "original": {
         "owner": "nix-community",
         "repo": "disko",
+        "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
         "type": "github"
       }
     },
@@ -75,6 +77,7 @@
       "original": {
         "owner": "nix-community",
         "repo": "home-manager",
+        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
         "type": "github"
       }
     },
@@ -92,8 +95,8 @@
       },
       "original": {
         "owner": "NixOS",
-        "ref": "master",
         "repo": "nixos-hardware",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
         "type": "github"
       }
     },
@@ -181,11 +184,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796662662,
-        "narHash": "sha256-Vrd283JST5tZvEI7/37MhTbRHJ20+Bj+xGMTWNFgAXg=",
+        "lastModified": 1796745752,
+        "narHash": "sha256-70VexM0ugoeEiZdw3sc6TV3h28rT2/Oi8Z04ZDSzQlQ=",
         "owner": "huydo862003",
         "repo": "typerighter",
-        "rev": "3e32d0477e12c22cc65ed68e6e261ce6088e2ece",
+        "rev": "1ec6cdd3f8d211efe59dd246c2f7c5d93ce7334a",
         "type": "github"
       },
       "original": {
